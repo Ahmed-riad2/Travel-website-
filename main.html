@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer - Japan</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* 1. Global Setup */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Nunito', sans-serif; background: #f0f8ff; color: #333; line-height: 1.5; }
+        h1, h2, h3 { font-family: 'Fredoka', sans-serif; }
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .title { text-align: center; color: #ff4757; margin: 30px 0 15px; font-size: 1.8rem; }
+
+        /* 2. Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800');
+            background-size: cover; background-position: center;
+            height: 50vh; color: #fff; text-align: center;
+            display: flex; flex-direction: column; justify-content: center; align-items: center;
+        }
+        .hero img { width: 80px; height: 80px; border-radius: 50%; border: 3px solid #fff; margin-bottom: 10px; }
+        .hero p { background: #ff6b81; padding: 4px 15px; border-radius: 20px; font-weight: 700; margin-top: 10px; }
+
+        /* 3. Reusable Grids (Rules, Packing, Places, Food, Facts) */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 15px; }
+
+        /* Cards Style */
+        .card { background: #fff; border-radius: 12px; padding: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0,0,0,0.05); }
+        .card img { width: 100%; height: 120px; object-fit: cover; border-radius: 8px; margin-bottom: 10px; }
+        .icon { font-size: 2rem; margin-bottom: 5px; }
+
+        /* Fun Facts Colors */
+        .fact { color: #fff; padding: 20px; border-radius: 12px; text-align: center; }
+        .fact-1 { background: #ff6b81; } .fact-2 { background: #1e90ff; }
+        .fact-3 { background: #2ed573; } .fact-4 { background: #ffa502; }
+
+        /* 4. Facts Table */
+        table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 10px; overflow: hidden; }
+        th, td { padding: 12px; text-align: left; border-bottom: 1px solid #eee; }
+        th { background: #70a1ff; color: #fff; }
+
+        /* 5. Footer */
+        footer { text-align: center; background: #2f3542; color: #fff; padding: 20px; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Hero Section -->
+    <header class="hero">
+        <img src="https://flagcdn.com/w160/jp.png" alt="Japan Flag">
+        <h1>JAPAN</h1>
+        <p>🌸 Welcome to Japan! 🌸</p>
+    </header>
+
+    <main class="container">
+        <!-- 2. About Section -->
+        <section class="card" style="margin-top: -30px; position: relative;">
+            <h2 class="title" style="margin-top:0;">About Japan</h2>
+            <p>Japan is a vibrant country where ancient traditions meet super-fast bullet trains, anime, and high-tech cities!</p>
+        </section>
+
+        <!-- 3. Travel Rules -->
+        <h2 class="title">Travel Rules</h2>
+        <div class="grid">
+            <div class="card"><div class="icon">🛂</div><h3>Passport</h3><p>Valid 6+ mos</p></div>
+            <div class="card"><div class="icon">📝</div><h3>Visa</h3><p>Tourist Visa</p></div>
+            <div class="card"><div class="icon">⚖️</div><h3>Laws</h3><p>Keep street quiet</p></div>
+            <div class="card"><div class="icon">💴</div><h3>Currency</h3><p>Yen (JPY)</p></div>
+            <div class="card"><div class="icon">🚑</div><h3>Emergency</h3><p>110 / 119</p></div>
+            <div class="card"><div class="icon">🗣️</div><h3>Language</h3><p>Japanese</p></div>
+        </div>
+
+        <!-- 4. What Should You Pack? -->
+        <h2 class="title">What to Pack</h2>
+        <div class="grid">
+            <div class="card"><div class="icon">👕</div><h3>Clothes</h3></div>
+            <div class="card"><div class="icon">💊</div><h3>Medicine</h3></div>
+            <div class="card"><div class="icon">🔌</div><h3>Charger</h3></div>
+            <div class="card"><div class="icon">💵</div><h3>Money</h3></div>
+            <div class="card"><div class="icon">📁</div><h3>Documents</h3></div>
+            <div class="card"><div class="icon">🔌</div><h3>Adapter</h3></div>
+        </div>
+
+        <!-- 5. Must Visit Places -->
+        <h2 class="title">Must-Visit Places</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1578637387939-43c525550085?w=400" alt="Mount Fuji">
+                <h3>Mount Fuji</h3><p>Famous volcano.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=400" alt="Tokyo">
+                <h3>Tokyo</h3><p>Neon city lights.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=400" alt="Kyoto">
+                <h3>Kyoto</h3><p>Historic shrines.</p>
+            </div>
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1590559899731-a382839e5549?w=400" alt="Osaka">
+                <h3>Osaka</h3><p>Street food hub.</p>
+            </div>
+        </div>
+
+        <!-- 6. Food to Try -->
+        <h2 class="title">Food to Try</h2>
+        <div class="grid">
+            <div class="card"><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?w=400" alt="Ramen"><h3>Ramen</h3></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400" alt="Sushi"><h3>Sushi</h3></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400" alt="Takoyaki"><h3>Takoyaki</h3></div>
+            <div class="card"><img src="https://images.unsplash.com/photo-1536256263959-770b48d82b0a?w=400" alt="Matcha"><h3>Matcha Sweets</h3></div>
+        </div>
+
+        <!-- 7. Fun Facts -->
+        <h2 class="title">Fun Facts</h2>
+        <div class="grid">
+            <div class="fact fact-1"><h3>#1</h3><p>4+ Million Vending Machines!</p></div>
+            <div class="fact fact-2"><h3>#2</h3><p>Bullet trains go up to 320 km/h.</p></div>
+            <div class="fact fact-3"><h3>#3</h3><p>Bowing is used to say hello.</p></div>
+            <div class="fact fact-4"><h3>#4</h3><p>Made up of 6,800+ islands!</p></div>
+        </div>
+
+        <!-- 8. Basic Information Table -->
+        <h2 class="title">Quick Facts</h2>
+        <table>
+            <tr><th>Detail</th><th>Information</th></tr>
+            <tr><td>Capital</td><td>Tokyo</td></tr>
+            <tr><td>Currency</td><td>Yen (¥)</td></tr>
+            <tr><td>Language</td><td>Japanese</td></tr>
+            <tr><td>Time Zone</td><td>JST (UTC+9)</td></tr>
+            <tr><td>Emergency</td><td>110 / 119</td></tr>
+        </table>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer>
+        <p>Made by <strong>Student Name</strong> | Travel Camp 2026</p>
+    </footer>
+
+</body>
+</html>
